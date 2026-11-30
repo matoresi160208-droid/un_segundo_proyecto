@@ -8,7 +8,7 @@ resultado = tk.StringVar(value="Escriba un nombre")  # Texto visible
 
 def mostrar(event=None):  # event es opcional para botón y teclado
     valor = nombre.get().strip()  # Recuperar texto actualizado
-    resultado.set(f"Te amo, {valor}" if valor else "Ingrese un nombre") # Actualizar el texto visible
+    resultado.set(f"Bienvenido, {valor}" if valor else "Ingrese un nombre") # Actualizar el texto visible
 
 campo = ttk.Entry(ventana, textvariable=nombre) # Empaquetar el campo de entrada
 campo.pack(padx=20, pady=10) # Empaquetar con margen lateral y vertical
